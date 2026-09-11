@@ -43,7 +43,7 @@ Highlights: Statistical validation using the non-parametric Friedman test across
 📈 **Impact of Monetary Policy on MASI**
 An econometric modeling project analyzing the effect of macroeconomic variables on the Moroccan stock market.
 
-Technologies: `R` `Statsmodels` `GARCH/EGARCH` `VAR/SVAR` `OLS`
+Technologies: `Python` `Statsmodels` `GARCH/EGARCH` `VAR/SVAR` `OLS`
 Highlights: Captured volatility asymmetry and detected post-COVID structural breaks using the Chow test.
 
 🚚 **Urban Delivery Route Optimization**
