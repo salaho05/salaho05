@@ -1,5 +1,5 @@
 # Salaheddine 🌟
-**Engineering Student | Data Science & AI Enthusiast**
+**Engineering Student | Data Science, Quantitative Risk & Generative AI**
 
 ---
 
@@ -13,14 +13,17 @@ Hello there! I'm Salaheddine, a passionate Engineering student at INSEA speciali
 
 Here's a glance at some of the technologies I love to work with:
 
-🛠 **Programming & Tools**
-`Python` `R` `SQL` `C` `Git` `AMPL` `CPLEX` `MiniZinc` `Power BI` `Excel` `SUMO`
-
 💻 **Programming Languages**
-`Python` `R` `SQL` `C` `VBA`
+`Python` `R` `SQL` `SAS` `C` `VBA`
+
+🛠 **Tools**
+`Git` `Docker` `MLflow` `Streamlit` `AMPL` `CPLEX` `MiniZinc` `Power BI` `Excel` `SUMO`
 
 🧠 **Machine Learning & AI**
-`Scikit-learn` `XGBoost` `PyTorch` `LSTM` `PPO` `MAPPO` `DQN` `SVM` `Random Forest` `LDA` `Naive Bayes`
+`Scikit-learn` `XGBoost` `LightGBM` `SHAP` `PyTorch` `LSTM` `PPO` `MAPPO` `DQN` `SVM` `Random Forest` `LDA` `Naive Bayes`
+
+🤖 **Generative AI & RAG**
+`LangChain` `LLM (Groq)` `ChromaDB` `FastEmbed` `BM25` `Reciprocal Rank Fusion`
 
 ---
 
@@ -28,19 +31,31 @@ Here's a glance at some of the technologies I love to work with:
 
 Here are a few highlights from my professional journey:
 
-📱 **SMS Spam Detection**
+🏦 **[AI-Powered Model Readiness Assessment (IRB / IFRS 9)](https://github.com/salaho05/model-readiness-rag)**
+A RAG assistant that checks a credit risk model's development documentation against 40 regulatory requirements (CRR, EBA Guidelines, ECB Guide to internal models, IFRS 9) and gives an argued opinion on whether it is ready for validation.
+
+Technologies: `Python` `LangChain` `Groq` `ChromaDB` `BM25` `Streamlit`
+Highlights: Hybrid retrieval (dense + BM25, RRF) over 2,747 regulatory chunks; 90% accuracy and Cohen's kappa of 0.82 against 120 reference verdicts, with no missing requirement ever rated "covered".
+
+💧 **[Leak Detection in a Drinking-Water Network (ONEE internship)](https://github.com/salaho05/water-leak-detection-ml)**
+Risk-based prioritisation of pipe inspections with a leakage-free ML pipeline, from data cleaning to a cost-based decision threshold.
+
+Technologies: `Python` `Scikit-learn` `XGBoost` `LightGBM` `SHAP`
+Highlights: Inspecting the top 10% riskiest segments finds 60% of real leaks (lift 5.2); grouped cross-validation, sector bootstrap confidence intervals and cost-benefit analysis.
+
+📱 **[SMS Spam Detection](https://github.com/salaho05/sms-spam-classifier)**
 A complete NLP pipeline for automatic SMS spam classification using Machine Learning.
 
 Technologies: `Python` `Scikit-learn` `NLTK` `TF-IDF` `Naive Bayes`
 Highlights: Achieved 97.58% accuracy on the UCI SMS Spam Collection dataset with robust text preprocessing and deployable model.
 
-💳 **Financial Fraud Detection**
+💳 **[Financial Fraud Detection](https://github.com/salaho05/credit-card-fraud-detection)**
 A comparative study of supervised methods for detecting fraudulent financial transactions.
 
 Technologies: `Python` `Scikit-learn` `SVM` `XGBoost` `LDA`
-Highlights: Statistical validation using the non-parametric Friedman test across precision, recall, F1, and AUC metrics.
+Highlights: Statistical validation using the non-parametric Friedman and Nemenyi tests across precision, recall, F1, and AUC metrics.
 
-📈 **Impact of Monetary Policy on MASI**
+📈 **[Impact of Monetary Policy on MASI](https://github.com/salaho05/masi-monetary-policy)**
 An econometric modeling project analyzing the effect of macroeconomic variables on the Moroccan stock market.
 
 Technologies: `Python` `Statsmodels` `GARCH/EGARCH` `VAR/SVAR` `OLS`
@@ -63,6 +78,9 @@ Highlights: Built 6 algorithms (Newton, BFGS, Conjugate Gradient, Trust-Region v
 ## 📊 Research & Interests
 
 I'm deeply passionate about leveraging **Artificial Intelligence**, **Machine Learning**, and **Mathematical Optimization** to solve real-world challenges. My interests lie at the intersection of these fields, with a focus on:
+
+🤖 **Generative AI for Model Risk Governance**  
+Using LLMs and retrieval-augmented generation to make regulatory and documentation checks faster, traceable and auditable.
 
 🧠 **Reinforcement Learning**  
 Exploring how intelligent agents can learn optimal decision-making policies in complex, dynamic environments.
