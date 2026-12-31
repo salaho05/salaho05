@@ -5,7 +5,7 @@
 
 ## 👋 About Me
 
-Hello there! I'm Salaheddine, a passionate Engineering student at INSEA specializing in Decision Sciences and Operational Research. My mission is to leverage data, machine learning, and mathematical optimization to solve complex industrial and financial problems. 🚀
+Hello there! I'm Salaheddine, a passionate Engineering student at INSEA specializing in Decision Sciences and Operational Research. My mission is to leverage data, machine learning, and mathematical optimization to solve complex financial problems. 🚀
 
 ---
 
